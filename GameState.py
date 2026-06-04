@@ -1,5 +1,5 @@
-from pythomon_game.PythoBuilder import PythoBuilder
-from pythomon_game.Pythomon import Pythomon
+from PythoBuilder import PythoBuilder
+from Pythomon import Pythomon
 
 class GameState:
     def __init__(self):

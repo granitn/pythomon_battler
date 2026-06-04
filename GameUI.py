@@ -2,7 +2,7 @@
 
 from readchar import key
 
-from pythomon_game.GameState import GameState
+from GameState import GameState
 import readchar
 class GameUI:
     def __init__(self,game_state: GameState):

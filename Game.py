@@ -1,8 +1,8 @@
 
-from pythomon_game.PythoBuilder import PythoBuilder
+from PythoBuilder import PythoBuilder
 import random
-from pythomon_game.GameState import GameState
-from pythomon_game.GameUI import GameUI
+from GameState import GameState
+from GameUI import GameUI
 import readchar
 
 # from pathlib import Path
@@ -74,7 +74,7 @@ class Game:
               f"\n{self.game_state.spieler_ptm.name} benutzt {attack.name}!!"
               f"\n{self.game_state.gegner_ptm.name} nimmt {attack.dmg} schaden!\n")
         if not self.game_state.gegner_ptm.alive:
-            print(f"{self.game_state.gegner_ptm.name} has fainted")
+            print(f"{self.game_state.gegner_ptm.name} ist ohnmächtig")
 
         # def finish_check(self):
         if not self.game_state.spieler_ptm.alive or not self.game_state.gegner_ptm.alive:
@@ -88,7 +88,7 @@ class Game:
         print(f"{self.game_state.gegner_ptm.name} benutzt {attack.name}!!"
               f"\n{self.game_state.spieler_ptm.name} nimmt {attack.dmg} schaden!\n")
         if not self.game_state.spieler_ptm.alive:
-            print(f"{self.game_state.spieler_ptm.name} has fainted")
+            print(f"{self.game_state.spieler_ptm.name} ist ohnmächtig")
         # def finish_check(self):
         if not self.game_state.spieler_ptm.alive or not self.game_state.gegner_ptm.alive:
             self.game_state.is_running = False

@@ -1,8 +1,8 @@
 import json
 import random
 from typing import Optional
-from pythomon_game.Angriff import Angriff
-from pythomon_game.Pythomon import Pythomon
+from Angriff import Angriff
+from Pythomon import Pythomon
 from pathlib import Path
 
 
