@@ -1,0 +1,202 @@
+[
+    {
+        "name": "Bulbasaur",
+        "hp": 45,
+        "angriffe": [
+            {"name": "Tackle", "dmg": 40},
+            {"name": "Rankenhieb", "dmg": 45},
+            {"name": "Rasierblatt", "dmg": 55},
+            {"name": "Solarstrahl", "dmg": 120}
+        ]
+    },
+    {
+        "name": "Ivysaur",
+        "hp": 60,
+        "angriffe": [
+            {"name": "Tackle", "dmg": 40},
+            {"name": "Rankenhieb", "dmg": 45},
+            {"name": "Rasierblatt", "dmg": 55},
+            {"name": "Solarstrahl", "dmg": 120}
+        ]
+    },
+    {
+        "name": "Venusaur",
+        "hp": 80,
+        "angriffe": [
+            {"name": "Rankenhieb", "dmg": 45},
+            {"name": "Rasierblatt", "dmg": 55},
+            {"name": "Matschbombe", "dmg": 90},
+            {"name": "Solarstrahl", "dmg": 120}
+        ]
+    },
+    {
+        "name": "Charmander",
+        "hp": 39,
+        "angriffe": [
+            {"name": "Kratzer", "dmg": 40},
+            {"name": "Glut", "dmg": 40},
+            {"name": "Flammenwurf", "dmg": 90},
+            {"name": "Feuersturm", "dmg": 110}
+        ]
+    },
+    {
+        "name": "Charmeleon",
+        "hp": 58,
+        "angriffe": [
+            {"name": "Kratzer", "dmg": 40},
+            {"name": "Glut", "dmg": 40},
+            {"name": "Flammenwurf", "dmg": 90},
+            {"name": "Feuerzahn", "dmg": 65}
+        ]
+    },
+    {
+        "name": "Charizard",
+        "hp": 78,
+        "angriffe": [
+            {"name": "Flammenwurf", "dmg": 90},
+            {"name": "Feuersturm", "dmg": 110},
+            {"name": "Luftschnitt", "dmg": 75},
+            {"name": "Hitzekoller", "dmg": 130}
+        ]
+    },
+    {
+        "name": "Squirtle",
+        "hp": 44,
+        "angriffe": [
+            {"name": "Tackle", "dmg": 40},
+            {"name": "Aquaknarre", "dmg": 40},
+            {"name": "Blubbstrahl", "dmg": 65},
+            {"name": "Hydropumpe", "dmg": 110}
+        ]
+    },
+    {
+        "name": "Wartortle",
+        "hp": 59,
+        "angriffe": [
+            {"name": "Aquaknarre", "dmg": 40},
+            {"name": "Blubbstrahl", "dmg": 65},
+            {"name": "Biss", "dmg": 60},
+            {"name": "Hydropumpe", "dmg": 110}
+        ]
+    },
+    {
+        "name": "Blastoise",
+        "hp": 79,
+        "angriffe": [
+            {"name": "Aquaknarre", "dmg": 40},
+            {"name": "Blubbstrahl", "dmg": 65},
+            {"name": "Surfer", "dmg": 90},
+            {"name": "Hydropumpe", "dmg": 110}
+        ]
+    },
+    {
+        "name": "Butterfree",
+        "hp": 60,
+        "angriffe": [
+            {"name": "Konfusion", "dmg": 50},
+            {"name": "Psychokinese", "dmg": 90},
+            {"name": "Käfergebrumm", "dmg": 90},
+            {"name": "Luftschnitt", "dmg": 75}
+        ]
+    },
+    {
+        "name": "Beedrill",
+        "hp": 65,
+        "angriffe": [
+            {"name": "Nadelrakete", "dmg": 25},
+            {"name": "Giftstachel", "dmg": 15},
+            {"name": "Kreuzschere", "dmg": 80},
+            {"name": "Gifthieb", "dmg": 80}
+        ]
+    },
+    {
+        "name": "Pidgeot",
+        "hp": 83,
+        "angriffe": [
+            {"name": "Windstoß", "dmg": 40},
+            {"name": "Flügelschlag", "dmg": 60},
+            {"name": "Luftschnitt", "dmg": 75},
+            {"name": "Sturzflug", "dmg": 120}
+        ]
+    },
+    {
+        "name": "Raticate",
+        "hp": 55,
+        "angriffe": [
+            {"name": "Biss", "dmg": 60},
+            {"name": "Hyperzahn", "dmg": 80},
+            {"name": "Knirscher", "dmg": 80},
+            {"name": "Ruckzuckhieb", "dmg": 40}
+        ]
+    },
+    {
+        "name": "Arbok",
+        "hp": 60,
+        "angriffe": [
+            {"name": "Giftstachel", "dmg": 15},
+            {"name": "Säure", "dmg": 40},
+            {"name": "Gifthieb", "dmg": 80},
+            {"name": "Knirscher", "dmg": 80}
+        ]
+    },
+    {
+        "name": "Pikachu",
+        "hp": 35,
+        "angriffe": [
+            {"name": "Donnerschock", "dmg": 40},
+            {"name": "Ruckzuckhieb", "dmg": 40},
+            {"name": "Donnerblitz", "dmg": 90},
+            {"name": "Donner", "dmg": 110}
+        ]
+    },
+    {
+        "name": "Raichu",
+        "hp": 60,
+        "angriffe": [
+            {"name": "Donnerschock", "dmg": 40},
+            {"name": "Donnerblitz", "dmg": 90},
+            {"name": "Donner", "dmg": 110},
+            {"name": "Voltwechsel", "dmg": 70}
+        ]
+    },
+    {
+        "name": "Sandshrew",
+        "hp": 50,
+        "angriffe": [
+            {"name": "Kratzer", "dmg": 40},
+            {"name": "Walzer", "dmg": 60},
+            {"name": "Schaufler", "dmg": 80},
+            {"name": "Erdbeben", "dmg": 100}
+        ]
+    },
+    {
+        "name": "Sandslash",
+        "hp": 75,
+        "angriffe": [
+            {"name": "Walzer", "dmg": 60},
+            {"name": "Schaufler", "dmg": 80},
+            {"name": "Erdbeben", "dmg": 100},
+            {"name": "Schlitzer", "dmg": 70}
+        ]
+    },
+    {
+        "name": "Nidoran♂",
+        "hp": 46,
+        "angriffe": [
+            {"name": "Hornattacke", "dmg": 65},
+            {"name": "Giftstachel", "dmg": 15},
+            {"name": "Doppelkick", "dmg": 30},
+            {"name": "Gifthieb", "dmg": 80}
+        ]
+    },
+    {
+        "name": "Nidoking",
+        "hp": 81,
+        "angriffe": [
+            {"name": "Hornattacke", "dmg": 65},
+            {"name": "Megahorn", "dmg": 120},
+            {"name": "Erdbeben", "dmg": 100},
+            {"name": "Gifthieb", "dmg": 80}
+        ]
+    }
+]
